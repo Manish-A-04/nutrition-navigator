@@ -111,7 +111,11 @@ Follow these steps to run the project locally.
         ```.env
         API_KEY = "YOUR_API_KEY_HERE"
         ```
-
+5. **Intializing directories**
+    * Run the `config.py` for setting up the directories .
+        ```bash
+        python config.py
+        ```
 ---
 
 ## ▶️ How to Run
